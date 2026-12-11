@@ -1,1 +1,81 @@
-<html></html>
+<html>
+<head>
+    <title>Telinet</title>
+    <link rel="icon" href="favico.png">
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="guide.css" />
+    <script src="guidecore.js"></script>
+    <script src="https:/backend-mrdannyarmstrong.github.io/telinet/cable.js"></script>
+    <script>
+        onload = function () {
+            channels = getwebchannels();
+            schedueles = getschedule();
+            addguide();
+            setInterval(function() {
+                    const minutes = new Date().getMinutes();
+                    if (minutes === 0 || minutes === 30) {
+                        window.location.reload();
+                    }
+                }, 60000);
+        }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0,  user-scalable=0">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body>
+    <div class="logobox">
+        <img src="logo.svg" alt="Logo" style="height: 32px;  margin-left: 10px;">
+    </div>
+    <table class="timebox">
+        <tbody>
+            <tr>
+                <td style="width: 100%;">Now</td>
+            </tr>
+        </tbody>
+    </table>
+    <table class="channellist">
+        <tbody id="channelbox">
+            <tr>
+                <td class="channamebox">1<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">2<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">3<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">4<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">5<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">6<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">7<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">8<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">9<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+            <tr>
+                <td class="channamebox">10<br>CHN</td>
+                <td class="chandescbox">No Information available</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
