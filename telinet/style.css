@@ -20,6 +20,13 @@ h2 {
     font-weight: normal;
 }
 
+iframe {
+    display: block; /* Removes the ~4px inline gap at the bottom */
+    width: 100vw;
+    height: 100vh;
+    border: none;
+}
+
 .infoboxtrig {
     width: 100%;
     height: 25px;
