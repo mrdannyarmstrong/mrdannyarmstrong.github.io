@@ -20,6 +20,14 @@
                 engine();
             }
         </script>
+        <script>
+            document.querySelector('input')
+                .addEventListener('keydown', (e) => {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                }
+                });
+</script>
     </head>
     <body>
         <center>
@@ -29,12 +37,25 @@
             <div class="main" id="mainui">
                 
             </div>
+            <div class="main" id="findui" style="display: none;">
+                <form onsubmit="return false">
+                    <input type="text" class="searchbox" id="searchbox">
+                    <img src="res/gosearch.png" alt="Find" height="28" onclick="gofind()">
+                </form>
+                <div class="resultbox" id="resultbox">
+
+                </div>
+            </div>
             <div class="bottombar">
-                <img src="res/home_active.png" alt="Home" style="margin-left: 21px;" height="24">
-                <img src="res/search_inactive.png" alt="Search" style="margin-left: 33px;" height="24">
+                <img src="res/home_active.png" alt="Home" style="margin-left: 21px;" height="24" id="homeact">
+                <img src="res/home_inactive.png" alt="Home" style="margin-left: 21px; display: none;;" height="24" id="homenoa" onclick="gohomesrc()">
+                <img src="res/search_active.png" alt="Search" style="margin-left: 33px; display: none;" height="24" id="findact">
+                <img src="res/search_inactive.png" alt="Search" style="margin-left: 33px;" height="24" id="findnoa" onclick="gofindsrc()">
                 <img src="res/upload.png" alt="Upload" style="margin-left: 26px;">
-                <img src="res/notification_inactive.png" alt="Notification" style="margin-left: 25px;" height="24">
-                <img src="res/profile_inactive.png" alt="Profile" style="margin-left: 33px;" height="24">
+                <img src="res/home_active.png" alt="Notification" style="margin-left: 25px; display: none;" height="24" id="notact">
+                <img src="res/notification_inactive.png" alt="Notification" style="margin-left: 25px;" height="24" id="notnoa">
+                <img src="res/profile_active.png" alt="Profile" style="margin-left: 33px; display: none;" height="24" id="prfact">
+                <img src="res/profile_inactive.png" alt="Profile" style="margin-left: 33px;" height="24" id="prfnoa">
             </div>
         </center>
     </body>
