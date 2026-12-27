@@ -11,7 +11,8 @@
         <link rel="stylesheet" href="style.css" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0,  user-scalable=0">
         <meta name="apple-mobile-web-app-capable" content="yes">
-        <meta name="apple-mobile-web-app-status-bar-style" content="black">
+        <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
         <script src="https://backend-mrdannyarmstrong.github.io/vineexp/backend.js"></script>
         <script src="engine.js"></script>
         <script>
@@ -46,16 +47,56 @@
 
                 </div>
             </div>
+            <div class="main" id="notui" style="display: none;">
+                <img src="res/empty_activity.png">
+                <h2 style="text-align: center;">No new notifications</h2>
+            </div>
+            <div class="main" id="proui" style="display: none">
+                <h1><img src="res/pfp.png" style="height: 48px;"> vineuser</h1>
+                <center>
+                    <table>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <h2>0</h2>
+                                    <h3>Followers</h3>
+                                </td>
+                                <td>
+                                    <h2>0</h2>
+                                    <h3>Following</h3>
+                                </td>
+                                <td>
+                                    <h2>0</h2>
+                                    <h3>Posts</h3>
+                                </td>
+                                <td>
+                                    <h2>0</h2>
+                                    <h3>Loops</h3>
+                                </td>
+                                <td>
+                                    <h2>0</h2>
+                                    <h3>Revine</h3>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </center>
+                <img src="res/empty_activity.png">
+                <h2 style="text-align: center;">No content here yet</h2>
+            </div>
+            <div class="main" id="usrui" style="display: none;">
+                
+            </div>
             <div class="bottombar">
                 <img src="res/home_active.png" alt="Home" style="margin-left: 21px;" height="24" id="homeact">
                 <img src="res/home_inactive.png" alt="Home" style="margin-left: 21px; display: none;;" height="24" id="homenoa" onclick="gohomesrc()">
                 <img src="res/search_active.png" alt="Search" style="margin-left: 33px; display: none;" height="24" id="findact">
                 <img src="res/search_inactive.png" alt="Search" style="margin-left: 33px;" height="24" id="findnoa" onclick="gofindsrc()">
                 <img src="res/upload.png" alt="Upload" style="margin-left: 26px;">
-                <img src="res/home_active.png" alt="Notification" style="margin-left: 25px; display: none;" height="24" id="notact">
-                <img src="res/notification_inactive.png" alt="Notification" style="margin-left: 25px;" height="24" id="notnoa">
+                <img src="res/notification_active.png" alt="Notification" style="margin-left: 25px; display: none;" height="24" id="notact">
+                <img src="res/notification_inactive.png" alt="Notification" style="margin-left: 25px;" height="24" id="notnoa" onclick="gonotsrc()">
                 <img src="res/profile_active.png" alt="Profile" style="margin-left: 33px; display: none;" height="24" id="prfact">
-                <img src="res/profile_inactive.png" alt="Profile" style="margin-left: 33px;" height="24" id="prfnoa">
+                <img src="res/profile_inactive.png" alt="Profile" style="margin-left: 33px;" height="24" id="prfnoa" onclick="goprfsrc()">
             </div>
         </center>
     </body>
